@@ -14,3 +14,11 @@
 {"ts": "2026-12-31T16:54:07Z", "event": "result", "mode": "engage", "rail": "mastodon", "item": "post-1798736047", "hash": "2e5adf24261753b249ef7abb", "status": "parked", "ref": {}, "detail": "MASTODON_INSTANCE/TOKEN not set"}
 {"ts": "2026-12-31T16:54:07Z", "event": "intent", "mode": "engage", "rail": "nostr", "item": "post-1798736047", "hash": "10e81e68fa7444c65bcfbde1"}
 {"ts": "2026-12-31T16:54:07Z", "event": "result", "mode": "engage", "rail": "nostr", "item": "post-1798736047", "hash": "10e81e68fa7444c65bcfbde1", "status": "parked", "ref": {}, "detail": "NOSTR_SK/NOSTR_NSEC not set"}
+{"ts": "2026-12-31T16:56:30Z", "event": "intent", "mode": "engage", "rail": "pixelfed", "item": "post-1798736190", "hash": "1471fc9e539761674e5318ad"}
+{"ts": "2026-12-31T16:56:30Z", "event": "result", "mode": "engage", "rail": "pixelfed", "item": "post-1798736190", "hash": "1471fc9e539761674e5318ad", "status": "parked", "ref": {}, "detail": "PIXELFED_TOKEN not set"}
+{"ts": "2026-12-31T16:56:30Z", "event": "intent", "mode": "engage", "rail": "bluesky", "item": "post-1798736190", "hash": "c87f203f5569cd7d4ceff526"}
+{"ts": "2026-12-31T16:56:30Z", "event": "result", "mode": "engage", "rail": "bluesky", "item": "post-1798736190", "hash": "c87f203f5569cd7d4ceff526", "status": "parked", "ref": {}, "detail": "BSKY_ID/BSKY_PASS not set"}
+{"ts": "2026-12-31T16:56:30Z", "event": "intent", "mode": "engage", "rail": "mastodon", "item": "post-1798736190", "hash": "64bc8a1c1f6d804bead2567c"}
+{"ts": "2026-12-31T16:56:30Z", "event": "result", "mode": "engage", "rail": "mastodon", "item": "post-1798736190", "hash": "64bc8a1c1f6d804bead2567c", "status": "parked", "ref": {}, "detail": "MASTODON_INSTANCE/TOKEN not set"}
+{"ts": "2026-12-31T16:56:30Z", "event": "intent", "mode": "engage", "rail": "nostr", "item": "post-1798736190", "hash": "a2d8716dc6f5eb270beb65a2"}
+{"ts": "2026-12-31T16:56:30Z", "event": "result", "mode": "engage", "rail": "nostr", "item": "post-1798736190", "hash": "a2d8716dc6f5eb270beb65a2", "status": "parked", "ref": {}, "detail": "NOSTR_SK/NOSTR_NSEC not set"}
