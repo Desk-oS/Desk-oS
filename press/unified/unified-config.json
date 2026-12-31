@@ -13,5 +13,8 @@
   "It gathers open tenders from public sources every morning and puts them on one desk.",
   "Side-by-side calculators help firms work out whether a tender is worth bidding on."
  ],
- "hashtags": []
+ "hashtags": [],
+ "secret_prefixes": [
+  "DESKOS"
+ ]
 }
